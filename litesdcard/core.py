@@ -85,6 +85,8 @@ class SDCore(LiteXModule):
         data_timeout = Signal()
         data_crc     = Signal()
 
+        self.data_count = data_count
+
         cmd          = Signal(6)
 
         self.comb += [
